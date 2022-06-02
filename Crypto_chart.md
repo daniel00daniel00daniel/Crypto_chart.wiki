@@ -12,5 +12,5 @@ A program a szükséges adatokat a [CoinMarketCap](https://coinmarketcap.com/) n
 A számításokhoz szükséges információkat egy listában elmentjük.    
 Bekérjük az excel táblázatban szereplő kriptovaluták nevét és kikeressük a hozzájuk tartozó aktuális árfolyamot.    
 Az excel frissítése 2 listát használunk:   
-     * list_for_update_excel lista menti a keresett árfolyamokat.   
-     * profit_loss lista menti a nyereség/veszteséget %-os formában.  
+* list_for_update_excel lista menti a keresett árfolyamokat.   
+* profit_loss lista menti a nyereség/veszteséget %-os formában.  
