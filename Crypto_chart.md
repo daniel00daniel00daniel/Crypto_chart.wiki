@@ -8,7 +8,7 @@
 4. A program automatikusan frissíti az excel tábla hiányzó mezőit
 
 # Működési elv
-A program a szükséges adatokat a [CoinMarketCap](https://coinmarketcap.com/) nevű oldalról gyűjti be API segítségével.
+A program a szükséges adatokat a [CoinMarketCap](https://coinmarketcap.com/) nevű oldalról gyűjti be API segítségével.\n
 A számításokhoz szükséges információkat egy listában elmentjük.
 Bekérjük az excel táblázatban szereplő kriptovaluták nevét és kikeressük a hozzájuk tartozó aktuális árfolyamot.
 Az excel frissítése 2 listát használunk:
